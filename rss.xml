@@ -37,6 +37,33 @@
       <dc:creator>Irteza Asad Rizvi</dc:creator>
     </item>
     <item>
+      <title>Prompt Injection Against AI Agents</title>
+      <link>https://blog.cubed.run/prompt-injection-against-ai-agents-8acd2df13d00</link>
+      <guid isPermaLink="true">https://blog.cubed.run/prompt-injection-against-ai-agents-8acd2df13d00</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>Prompt injection is the top security risk for AI agents. Why system prompts and classifiers fail, the lethal trifecta, and the code-level defenses that actually hold, with runnable demos.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
+    <item>
+      <title>MCP Went Stateless. Here&apos;s How I&apos;d Migrate a Server.</title>
+      <link>https://blog.cubed.run/mcp-went-stateless-heres-how-i-d-migrate-a-server-b8df236638df</link>
+      <guid isPermaLink="true">https://blog.cubed.run/mcp-went-stateless-heres-how-i-d-migrate-a-server-b8df236638df</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>The 2026-07-28 MCP spec removed sessions, the initialize handshake and ping. Deleting that code is the easy part; the state that moved into your code brings two bugs that fail silently.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
+    <item>
+      <title>How to Feed PDFs to AI the Right Way: 7 Fixes Before You Hit Upload</title>
+      <link>https://blog.cubed.run/i-fed-my-own-pdfs-to-an-ai-and-watched-it-get-them-wrong-6bdb77d7d0b0</link>
+      <guid isPermaLink="true">https://blog.cubed.run/i-fed-my-own-pdfs-to-an-ai-and-watched-it-get-them-wrong-6bdb77d7d0b0</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>A hands-on tour of why documents break LLMs. The model is rarely the problem, the file is: merged columns, footnotes read as headlines, missed pages, and the boring fixes that work.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
+    <item>
       <title>AI-enabled web development: notes from a year of shipping it</title>
       <link>https://irtezaasadrizvi.github.io/writing/ai-enabled-web-development</link>
       <guid isPermaLink="true">https://irtezaasadrizvi.github.io/writing/ai-enabled-web-development</guid>
