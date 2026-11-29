@@ -9,7 +9,7 @@
     <description>Technical deep-dives on Node.js internals, AI and LLM engineering, adversarial machine learning, DevOps, and web security.</description>
     <language>en-us</language>
     <copyright>© 2026 Irteza Asad Rizvi</copyright>
-    <lastBuildDate>Sun, 01 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
     <managingEditor>noreply@irtezaasadrizvi.github.io (Irteza Asad Rizvi)</managingEditor>
     <webMaster>noreply@irtezaasadrizvi.github.io (Irteza Asad Rizvi)</webMaster>
     <generator>Next.js</generator>
@@ -19,19 +19,28 @@
       <link>https://irtezaasadrizvi.github.io/writing</link>
     </image>
     <item>
+      <title>How to Choose the Right AI Tool: A 5-Minute Guide for Founders</title>
+      <link>https://irtezaasadrizvi.github.io/writing/how-to-choose-the-right-ai-tool</link>
+      <guid isPermaLink="true">https://irtezaasadrizvi.github.io/writing/how-to-choose-the-right-ai-tool</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>A founder friend had fourteen tabs of &quot;best AI tools&quot; lists open and still hadn&apos;t picked one. The fix isn&apos;t a better ranking. It&apos;s starting from the job you need done, and a five minute routine that gets anyone from &quot;I need help with X&quot; to a tool they actually use.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
+    <item>
       <title>Your MCP Server Is Eating Your Context Window</title>
-      <link>/writing/mcp-server-context-window</link>
-      <guid isPermaLink="true">/writing/mcp-server-context-window</guid>
-      <pubDate>Sun, 01 Nov 2026 12:00:00 GMT</pubDate>
+      <link>https://irtezaasadrizvi.github.io/writing/mcp-server-context-window</link>
+      <guid isPermaLink="true">https://irtezaasadrizvi.github.io/writing/mcp-server-context-window</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <category>AI</category>
       <description>I connected a handful of MCP servers to my agent, typed &quot;hi&quot;, and paid for tens of thousands of tokens before the model said a word. Nothing was broken. That is just what MCP does by default: every tool from every connected server gets described to the model, in full, on every single turn.</description>
       <dc:creator>Irteza Asad Rizvi</dc:creator>
     </item>
     <item>
       <title>AI-enabled web development: notes from a year of shipping it</title>
-      <link>/writing/ai-enabled-web-development</link>
-      <guid isPermaLink="true">/writing/ai-enabled-web-development</guid>
-      <pubDate>Fri, 01 May 2026 12:00:00 GMT</pubDate>
+      <link>https://irtezaasadrizvi.github.io/writing/ai-enabled-web-development</link>
+      <guid isPermaLink="true">https://irtezaasadrizvi.github.io/writing/ai-enabled-web-development</guid>
+      <pubDate>Sun, 03 May 2026 00:00:00 GMT</pubDate>
       <category>AI</category>
       <description>I&apos;ve been shipping what people are now calling &apos;AI-enabled web development&apos; for about a year - local-first coding agents on top of Ollama, Claude Code plugins, MCP servers wired into real codebases, ONNX models running in the browser. Here&apos;s what&apos;s worked, what hasn&apos;t, and the loops I keep coming back to.</description>
       <dc:creator>Irteza Asad Rizvi</dc:creator>
