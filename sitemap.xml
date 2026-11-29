@@ -992,6 +992,9 @@
 </url>
 <url>
 <loc>https://irtezaasadrizvi.github.io/writing/ai-enabled-web-development</loc>
+<image:image>
+<image:loc>https://irtezaasadrizvi.github.io/ai-enabled-web-development-workflow.webp</image:loc>
+</image:image>
 <lastmod>2026-05-03T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
