@@ -9,7 +9,7 @@
     <description>Technical deep-dives on Node.js internals, AI and LLM engineering, adversarial machine learning, DevOps, and web security.</description>
     <language>en-us</language>
     <copyright>© 2026 Irteza Asad Rizvi</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
     <managingEditor>noreply@irtezaasadrizvi.github.io (Irteza Asad Rizvi)</managingEditor>
     <webMaster>noreply@irtezaasadrizvi.github.io (Irteza Asad Rizvi)</webMaster>
     <generator>Next.js</generator>
@@ -18,6 +18,42 @@
       <title>Irteza Asad Rizvi - Writing</title>
       <link>https://irtezaasadrizvi.github.io/writing</link>
     </image>
+    <item>
+      <title>5 Claude Skills That Fix Claude&apos;s Lazy Teaching (Learn Anything in a Day)</title>
+      <link>https://blog.cubed.run/5-claude-skills-that-fix-claudes-lazy-teaching-learn-anything-in-a-day-1bf7d7c64e6d</link>
+      <guid isPermaLink="true">https://blog.cubed.run/5-claude-skills-that-fix-claudes-lazy-teaching-learn-anything-in-a-day-1bf7d7c64e6d</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>Claude explains everything at once and never checks whether you understood. Five popular skills that turn it into a real teacher, with sourced lessons, quizzes and notes that carry over between sessions.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
+    <item>
+      <title>Your MCP Server Has a Bug Your Tests Will Never Catch. Here&apos;s How to Find It.</title>
+      <link>https://blog.cubed.run/your-mcp-server-has-a-bug-your-tests-will-never-catch-heres-how-to-find-it-c0ad6e548c40</link>
+      <guid isPermaLink="true">https://blog.cubed.run/your-mcp-server-has-a-bug-your-tests-will-never-catch-heres-how-to-find-it-c0ad6e548c40</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>I built mcp-chaos, an open source CLI that attacks an MCP server with retries, stolen handles and lying headers. What it found, starting with my own code, and how to fix each one.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
+    <item>
+      <title>The Easiest Explanation of AI Agents You&apos;ll Ever Read</title>
+      <link>https://blog.cubed.run/what-an-ai-agent-actually-is-a-model-a-menu-of-tools-and-a-loop-05e0a70635f9</link>
+      <guid isPermaLink="true">https://blog.cubed.run/what-an-ai-agent-actually-is-a-model-a-menu-of-tools-and-a-loop-05e0a70635f9</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>An agent is a model, a menu of tools and a harness, repeated in a loop until the task is done. A plain-language tour of what actually happens when an AI agent books your flight.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
+    <item>
+      <title>Your AI Agent Can Leak Your Secrets Without Ever Mentioning Them</title>
+      <link>https://blog.cubed.run/your-ai-agent-can-leak-your-secrets-without-ever-mentioning-them-3ecbefbbd8e9</link>
+      <guid isPermaLink="true">https://blog.cubed.run/your-ai-agent-can-leak-your-secrets-without-ever-mentioning-them-3ecbefbbd8e9</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>AI</category>
+      <description>Exfiltration is a network problem, not a prompt problem. A secret can leave in an image URL, a tool call or a query string, and the fixes are boring network controls rather than clever system prompts.</description>
+      <dc:creator>Irteza Asad Rizvi</dc:creator>
+    </item>
     <item>
       <title>How to Choose the Right AI Tool: A 5-Minute Guide for Founders</title>
       <link>https://irtezaasadrizvi.github.io/writing/how-to-choose-the-right-ai-tool</link>
